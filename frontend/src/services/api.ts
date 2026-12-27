@@ -1,3 +1,4 @@
+import { isHostedDemo } from "../runtime";
 import type {
   CategoriesResponse,
   ChatResponse,
@@ -35,7 +36,7 @@ async function apiFetch<T>(
     if (!response.ok) {
       throw new ApiError(
         response.status === 0
-          ? "Campus AI could not reach the local backend."
+          ? (isHostedDemo ? "Campus AI could not reach the hosted server." : "Campus AI could not reach the local backend.")
           : `Campus AI request failed (${response.status}).`,
       );
     }
@@ -43,10 +44,12 @@ async function apiFetch<T>(
   } catch (error) {
     if (error instanceof ApiError) throw error;
     if (error instanceof DOMException && error.name === "AbortError") {
-      throw new ApiError("The local backend request timed out.");
+      throw new ApiError(isHostedDemo ? "The hosted server request timed out. Please retry." : "The local backend request timed out.");
     }
     throw new ApiError(
-      "Campus AI could not connect to the local backend. Make sure the FastAPI server is running.",
+      isHostedDemo
+        ? "Campus AI could not connect to the hosted server. It may be starting up; please retry in a minute."
+        : "Campus AI could not connect to the local backend. Make sure the FastAPI server is running.",
     );
   } finally {
     externalSignal?.removeEventListener("abort", abortFromExternal);

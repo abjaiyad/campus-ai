@@ -1,3 +1,4 @@
+import { isHostedDemo } from "./runtime";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AppShell } from "./components/AppShell";
 import { ChatInput } from "./components/ChatInput";
@@ -150,7 +151,9 @@ export default function App() {
       setBackendStatus(health.status);
       if (health.status === "unavailable") {
         setConnectionError(
-          "The local backend is unavailable. Make sure the FastAPI server is running.",
+          isHostedDemo
+            ? "The hosted server is unavailable. It may be starting up; please retry in a minute."
+            : "The local backend is unavailable. Make sure the FastAPI server is running.",
         );
       }
     } catch (caught) {
@@ -158,7 +161,7 @@ export default function App() {
       setConnectionError(
         caught instanceof Error
           ? caught.message
-          : "Campus AI could not connect to the local backend.",
+          : (isHostedDemo ? "Campus AI could not connect to the hosted server." : "Campus AI could not connect to the local backend."),
       );
     }
   }, []);

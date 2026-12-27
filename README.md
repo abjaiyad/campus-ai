@@ -91,7 +91,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
 
 The setup script creates both `backend\.venv` and `.venv`, installs the pinned Python packages, and uses the committed npm lockfile. It uses the Python executable on your PATH by default. If another compatible interpreter is installed, pass `-PythonExecutable "C:\path\to\python.exe"` to the setup script. No administrator permissions or Copilot subscription are required.
 
-Open **http://127.0.0.1:5173** in your browser. Stop the servers with Ctrl+C.
+Once both local servers are running, open **http://127.0.0.1:5173** on your own computer. Stop the servers with Ctrl+C. This loopback address is not a public live demo. For optional public hosting, see [the hosting guide](docs/HOSTING.md).
 
 <details>
 <summary>Manual setup and separate terminals</summary>

@@ -1,6 +1,7 @@
 import { AlertCircle, Send } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
+import { isHostedDemo } from "../runtime";
 
 interface ChatInputProps {
   loading: boolean;
@@ -93,7 +94,9 @@ export function ChatInput({
         </button>
       </div>
       <p className="composer-disclaimer">
-        Campus AI uses local demo information. Verify important details.
+        {isHostedDemo
+          ? "Public demo: fictional data. Questions go to the hosted server. Do not enter personal information."
+          : "Campus AI uses local demo information. Verify important details."}
       </p>
     </div>
   );
