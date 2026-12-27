@@ -1,0 +1,478 @@
+{
+  "college_name": "Demo College",
+  "data_notice": "DEMONSTRATION DATA ONLY. All college details in this file are fictional and must be replaced with verified information before real use.",
+  "faqs": [
+    {
+      "intent": "admission_process",
+      "category": "Admission",
+      "examples": [
+        "How do I apply for admission?",
+        "What is the admission process?"
+      ],
+      "keywords": [
+        "admission process",
+        "admission",
+        "apply",
+        "application",
+        "enroll"
+      ],
+      "answer": "Demo information: Submit the online application form, upload the required documents, pay the application fee, and wait for the admission review."
+    },
+    {
+      "intent": "admission_documents",
+      "category": "Admission",
+      "examples": [
+        "Which documents are needed for admission?",
+        "What papers do I need to apply?"
+      ],
+      "keywords": [
+        "documents",
+        "needed",
+        "papers",
+        "certificates",
+        "application"
+      ],
+      "answer": "Demo information: The application usually needs identity proof, recent photographs, mark sheets, transfer certificate, and an address proof."
+    },
+    {
+      "intent": "admission_deadline",
+      "category": "Admission",
+      "examples": [
+        "When is the admission deadline?",
+        "What is the last date to apply?"
+      ],
+      "keywords": ["deadline", "last date", "closing", "apply"],
+      "answer": "Demo information: The fictional admission deadline is 30 June. Always check the official college notice for a real deadline."
+    },
+    {
+      "intent": "admission_status",
+      "category": "Admission",
+      "examples": [
+        "How can I check my admission status?",
+        "Where do I see my application result?"
+      ],
+      "keywords": ["status", "application", "result", "admission"],
+      "answer": "Demo information: Applicants can check their fictional application status by entering their application number on the college admission portal."
+    },
+    {
+      "intent": "admission_contact",
+      "category": "Admission",
+      "examples": [
+        "Who can help me with admission?",
+        "How do I contact the admissions office?"
+      ],
+      "keywords": ["admissions", "admission office", "help", "contact"],
+      "answer": "Demo information: The fictional admissions office can be contacted at admissions@democollege.example or +91-00000-00001."
+    },
+    {
+      "intent": "undergraduate_eligibility",
+      "category": "Eligibility",
+      "examples": [
+        "Am I eligible for an undergraduate course?",
+        "What qualification is needed for a bachelor's degree?"
+      ],
+      "keywords": ["undergraduate", "bachelor", "degree", "eligibility"],
+      "answer": "Demo information: A student generally needs to have passed higher secondary school or an equivalent examination for undergraduate admission."
+    },
+    {
+      "intent": "postgraduate_eligibility",
+      "category": "Eligibility",
+      "examples": [
+        "What is needed for postgraduate admission?",
+        "Can I join a master's course?"
+      ],
+      "keywords": ["postgraduate", "master", "masters", "eligibility"],
+      "answer": "Demo information: A relevant bachelor's degree is generally needed for postgraduate admission."
+    },
+    {
+      "intent": "diploma_eligibility",
+      "category": "Eligibility",
+      "examples": [
+        "Am I eligible for a diploma?",
+        "What is the diploma eligibility?"
+      ],
+      "keywords": ["diploma", "eligibility", "qualification"],
+      "answer": "Demo information: Most fictional diploma courses require a pass in secondary school or equivalent."
+    },
+    {
+      "intent": "age_eligibility",
+      "category": "Eligibility",
+      "examples": [
+        "Is there an age limit?",
+        "What age is required for admission?"
+      ],
+      "keywords": ["age", "limit", "years", "eligibility"],
+      "answer": "Demo information: There is no general age limit in this fictional college, but individual course rules may apply."
+    },
+    {
+      "intent": "courses_available",
+      "category": "Courses",
+      "examples": [
+        "Which courses are available?",
+        "What programs can I study?"
+      ],
+      "keywords": ["courses", "programs", "subjects", "study"],
+      "answer": "Demo information: The fictional college offers Computer Science, Business Administration, Design, and Diploma programs."
+    },
+    {
+      "intent": "computer_science_course",
+      "category": "Courses",
+      "examples": [
+        "Tell me about the Computer Science course.",
+        "Does the college offer CSE?"
+      ],
+      "keywords": ["computer science", "cse", "programming", "software"],
+      "answer": "Demo information: The fictional B.Sc. Computer Science course covers programming, databases, networking, and software development."
+    },
+    {
+      "intent": "business_course",
+      "category": "Courses",
+      "examples": [
+        "Tell me about the Business Administration course.",
+        "Is BBA available?"
+      ],
+      "keywords": ["business", "administration", "bba", "management"],
+      "answer": "Demo information: The fictional BBA course covers marketing, finance, human resources, and business communication."
+    },
+    {
+      "intent": "design_course",
+      "category": "Courses",
+      "examples": [
+        "Does the college have a Design course?",
+        "Tell me about graphic design."
+      ],
+      "keywords": ["design", "graphic", "creative", "art"],
+      "answer": "Demo information: The fictional Design program covers visual design, typography, digital illustration, and portfolio development."
+    },
+    {
+      "intent": "course_selection",
+      "category": "Courses",
+      "examples": [
+        "How do I choose a course?",
+        "Which course is right for me?"
+      ],
+      "keywords": ["choose", "selection", "right course", "course"],
+      "answer": "Demo information: Choose a course by comparing your interests, career goals, eligibility, course content, and the required study duration."
+    },
+    {
+      "intent": "course_fees",
+      "category": "Course fees",
+      "examples": [
+        "What are the course fees?",
+        "How much does a course cost?"
+      ],
+      "keywords": ["course fees", "fees", "cost", "price", "tuition"],
+      "answer": "Demo information: In this fictional college, undergraduate tuition is 50,000 rupees per semester, and diploma tuition is 30,000 rupees per semester."
+    },
+    {
+      "intent": "fee_payment",
+      "category": "Course fees",
+      "examples": [
+        "How do I pay my fees?",
+        "Can I pay fees online?"
+      ],
+      "keywords": ["pay", "payment", "fees", "online"],
+      "answer": "Demo information: Fees can be paid through the fictional student portal using a debit card, credit card, or bank transfer."
+    },
+    {
+      "intent": "fee_refund",
+      "category": "Course fees",
+      "examples": [
+        "Can I get a fee refund?",
+        "What is the refund policy?"
+      ],
+      "keywords": ["refund", "return", "fees", "cancel"],
+      "answer": "Demo information: The fictional refund policy allows a refund before classes begin, minus a processing charge. No refund is available after classes start."
+    },
+    {
+      "intent": "installment_fees",
+      "category": "Course fees",
+      "examples": [
+        "Can I pay fees in installments?",
+        "Is there an installment option?"
+      ],
+      "keywords": ["installments", "installment", "fees", "part payment"],
+      "answer": "Demo information: The fictional college allows semester fees to be split into two installments with approval from the accounts office."
+    },
+    {
+      "intent": "course_duration",
+      "category": "Course duration",
+      "examples": [
+        "How long is the course?",
+        "What is the course duration?"
+      ],
+      "keywords": ["course duration", "duration", "long", "years", "course"],
+      "answer": "Demo information: Undergraduate courses are fictional four-year programs, while diploma courses are two-year programs."
+    },
+    {
+      "intent": "part_time_duration",
+      "category": "Course duration",
+      "examples": [
+        "How long is a part-time course?",
+        "What is the duration of evening classes?"
+      ],
+      "keywords": ["part-time", "evening", "duration", "long"],
+      "answer": "Demo information: The fictional part-time program takes one extra year because students attend fewer classes each week."
+    },
+    {
+      "intent": "scholarships_available",
+      "category": "Scholarships",
+      "examples": [
+        "Are scholarships available?",
+        "Does the college offer financial aid?"
+      ],
+      "keywords": ["scholarships", "financial aid", "grants", "support"],
+      "answer": "Demo information: The fictional college offers merit scholarships, need-based aid, and a sports scholarship."
+    },
+    {
+      "intent": "scholarship_eligibility",
+      "category": "Scholarships",
+      "examples": [
+        "Who can apply for a scholarship?",
+        "What is the scholarship eligibility?"
+      ],
+      "keywords": ["scholarship", "eligibility", "merit", "income"],
+      "answer": "Demo information: Merit scholarships require strong academic marks, while need-based aid requires a household income document."
+    },
+    {
+      "intent": "scholarship_application",
+      "category": "Scholarships",
+      "examples": [
+        "How do I apply for a scholarship?",
+        "Where can I submit the scholarship form?"
+      ],
+      "keywords": ["scholarship", "apply", "form", "application"],
+      "answer": "Demo information: Students submit the fictional scholarship form through the student portal before the announced deadline."
+    },
+    {
+      "intent": "library_hours",
+      "category": "Library",
+      "examples": [
+        "When is the library open?",
+        "What are the library timings?"
+      ],
+      "keywords": ["library", "hours", "timings", "open"],
+      "answer": "Demo information: The fictional library is open from 8:00 AM to 8:00 PM on weekdays and from 9:00 AM to 4:00 PM on Saturdays."
+    },
+    {
+      "intent": "library_membership",
+      "category": "Library",
+      "examples": [
+        "How do I become a library member?",
+        "Do students need a library card?"
+      ],
+      "keywords": ["library", "member", "membership", "card"],
+      "answer": "Demo information: Every enrolled student receives a fictional library card after completing student registration."
+    },
+    {
+      "intent": "library_books",
+      "category": "Library",
+      "examples": [
+        "How many books can I borrow?",
+        "What is the borrowing limit?"
+      ],
+      "keywords": ["borrow", "books", "limit", "library"],
+      "answer": "Demo information: A fictional student can borrow up to four books for two weeks."
+    },
+    {
+      "intent": "hostel_available",
+      "category": "Hostel",
+      "examples": [
+        "Is hostel accommodation available?",
+        "Does the college have hostels?"
+      ],
+      "keywords": ["hostel", "accommodation", "residence", "room"],
+      "answer": "Demo information: The fictional college has separate hostels for students, subject to room availability."
+    },
+    {
+      "intent": "hostel_fees",
+      "category": "Hostel",
+      "examples": [
+        "What is the hostel fee?",
+        "How much does hostel accommodation cost?"
+      ],
+      "keywords": ["hostel", "fees", "cost", "rent"],
+      "answer": "Demo information: The fictional hostel fee is 25,000 rupees per semester, including basic meals."
+    },
+    {
+      "intent": "hostel_application",
+      "category": "Hostel",
+      "examples": [
+        "How do I apply for a hostel room?",
+        "Where can I request hostel admission?"
+      ],
+      "keywords": ["hostel", "apply", "room", "application"],
+      "answer": "Demo information: Students request a fictional hostel room through the student portal after admission."
+    },
+    {
+      "intent": "hostel_rules",
+      "category": "Hostel",
+      "examples": [
+        "What are the hostel rules?",
+        "Are visitors allowed in the hostel?"
+      ],
+      "keywords": ["hostel", "rules", "visitors", "curfew"],
+      "answer": "Demo information: The fictional hostel has a 10:00 PM curfew, visitor registration, and quiet hours after 11:00 PM."
+    },
+    {
+      "intent": "placement_record",
+      "category": "Placements",
+      "examples": [
+        "What is the placement record?",
+        "How many students get placed?"
+      ],
+      "keywords": ["placement", "placed", "record", "jobs"],
+      "answer": "Demo information: In this fictional example, 80 percent of eligible final-year students received placement offers."
+    },
+    {
+      "intent": "placement_companies",
+      "category": "Placements",
+      "examples": [
+        "Which companies visit for placements?",
+        "Who recruits students?"
+      ],
+      "keywords": ["companies", "recruiters", "placement", "visit"],
+      "answer": "Demo information: Fictional recruiters include sample technology, banking, retail, and consulting companies."
+    },
+    {
+      "intent": "placement_training",
+      "category": "Placements",
+      "examples": [
+        "Is placement training provided?",
+        "Do you prepare students for interviews?"
+      ],
+      "keywords": ["placement", "training", "interview", "resume"],
+      "answer": "Demo information: The fictional placement cell provides resume workshops, mock interviews, aptitude practice, and communication training."
+    },
+    {
+      "intent": "exam_schedule",
+      "category": "Examinations",
+      "examples": [
+        "When are the examinations?",
+        "Where can I see the exam schedule?"
+      ],
+      "keywords": ["exam", "examination", "schedule", "timetable"],
+      "answer": "Demo information: The fictional examination timetable is published on the student portal two weeks before exams."
+    },
+    {
+      "intent": "exam_revaluation",
+      "category": "Examinations",
+      "examples": [
+        "Can I request revaluation?",
+        "How do I apply for a recheck?"
+      ],
+      "keywords": ["revaluation", "recheck", "answer sheet", "exam"],
+      "answer": "Demo information: Students can request fictional revaluation within seven days after results are published."
+    },
+    {
+      "intent": "exam_results",
+      "category": "Examinations",
+      "examples": [
+        "Where can I check exam results?",
+        "How do I see my marks?"
+      ],
+      "keywords": ["results", "marks", "grades", "exam"],
+      "answer": "Demo information: Fictional results are available on the student portal using the student registration number."
+    },
+    {
+      "intent": "attendance_requirement",
+      "category": "Attendance",
+      "examples": [
+        "What is the attendance requirement?",
+        "How much attendance do I need?"
+      ],
+      "keywords": ["attendance", "required", "percentage", "present"],
+      "answer": "Demo information: The fictional minimum attendance requirement is 75 percent in each course."
+    },
+    {
+      "intent": "attendance_shortage",
+      "category": "Attendance",
+      "examples": [
+        "What happens if my attendance is low?",
+        "Can I write exams with attendance shortage?"
+      ],
+      "keywords": ["attendance", "shortage", "low", "exam"],
+      "answer": "Demo information: Students with fictional attendance shortages may need to submit a valid reason and meet the attendance review committee."
+    },
+    {
+      "intent": "college_timings",
+      "category": "College timings",
+      "examples": [
+        "What are the college timings?",
+        "When does college start?"
+      ],
+      "keywords": ["college", "timings", "hours", "start"],
+      "answer": "Demo information: Fictional college hours are from 9:00 AM to 4:30 PM from Monday to Friday."
+    },
+    {
+      "intent": "weekend_classes",
+      "category": "College timings",
+      "examples": [
+        "Are there classes on weekends?",
+        "Is the college open on Saturday?"
+      ],
+      "keywords": ["weekend", "saturday", "sunday", "classes"],
+      "answer": "Demo information: Regular classes are not held on weekends in this fictional schedule, except for approved events or workshops."
+    },
+    {
+      "intent": "transportation_available",
+      "category": "Transportation",
+      "examples": [
+        "Does the college provide transportation?",
+        "Are college buses available?"
+      ],
+      "keywords": ["transportation", "bus", "shuttle", "travel"],
+      "answer": "Demo information: The fictional college operates buses on selected routes for enrolled students."
+    },
+    {
+      "intent": "transportation_routes",
+      "category": "Transportation",
+      "examples": [
+        "Which bus routes are available?",
+        "Where do college buses stop?"
+      ],
+      "keywords": ["bus", "routes", "stops", "transport"],
+      "answer": "Demo information: Fictional bus routes cover the central station, city center, north district, and south district."
+    },
+    {
+      "intent": "campus_facilities",
+      "category": "Campus facilities",
+      "examples": [
+        "What facilities are available on campus?",
+        "What can students use on campus?"
+      ],
+      "keywords": ["facilities", "campus", "amenities", "available"],
+      "answer": "Demo information: The fictional campus has classrooms, laboratories, a library, sports grounds, a cafeteria, and Wi-Fi areas."
+    },
+    {
+      "intent": "cafeteria",
+      "category": "Campus facilities",
+      "examples": [
+        "Is there a cafeteria?",
+        "Where can students eat?"
+      ],
+      "keywords": ["cafeteria", "canteen", "food", "eat"],
+      "answer": "Demo information: The fictional cafeteria serves vegetarian meals, snacks, and beverages from 8:00 AM to 6:00 PM."
+    },
+    {
+      "intent": "contact_information",
+      "category": "Contact information",
+      "examples": [
+        "What is the college contact information?",
+        "How can I contact the college?"
+      ],
+      "keywords": ["contact", "phone", "email", "address"],
+      "answer": "Demo information: The fictional college email is info@democollege.example, phone is +91-00000-00000, and address is 1 Demo Road, Example City."
+    },
+    {
+      "intent": "office_hours",
+      "category": "Contact information",
+      "examples": [
+        "When is the college office open?",
+        "What are the office hours?"
+      ],
+      "keywords": ["office", "hours", "open", "contact"],
+      "answer": "Demo information: The fictional administrative office is open from 9:00 AM to 5:00 PM on weekdays."
+    }
+  ]
+}

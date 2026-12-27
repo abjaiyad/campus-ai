@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "intents": {
+    "admission_process": {
+      "phrases": [
+        {"text": "apply for admission", "canonical": "admission process"},
+        {"text": "admission procedure", "canonical": "admission process"},
+        {"text": "join college", "canonical": "admission process"},
+        {"text": "submit an application", "canonical": "admission process"}
+      ]
+    },
+    "admission_documents": {
+      "phrases": [
+        {"text": "documents needed", "canonical": "admission documents"},
+        {"text": "required documents", "canonical": "admission documents"},
+        {"text": "papers needed", "canonical": "admission documents"},
+        {"text": "certificates should submit", "canonical": "admission documents"},
+        {
+          "text": "certificates should i submit apply for admission",
+          "canonical": "admission documents"
+        }
+      ]
+    },
+    "admission_deadline": {
+      "phrases": [
+        {"text": "admission deadline", "canonical": "admission deadline"},
+        {"text": "last date to apply", "canonical": "admission deadline"},
+        {"text": "application window close", "canonical": "admission deadline"},
+        {"text": "final application date", "canonical": "admission deadline"}
+      ]
+    },
+    "admission_status": {
+      "phrases": [
+        {"text": "admission status", "canonical": "admission status"},
+        {"text": "application status", "canonical": "admission status"},
+        {"text": "application accepted", "canonical": "admission status"},
+        {"text": "application decision", "canonical": "admission status"}
+      ]
+    },
+    "admission_contact": {
+      "phrases": [
+        {"text": "admissions office", "canonical": "admission contact"},
+        {"text": "admission contact", "canonical": "admission contact"},
+        {"text": "enrollment questions", "canonical": "admission contact"}
+      ]
+    },
+    "undergraduate_eligibility": {
+      "phrases": [
+        {"text": "undergraduate course", "canonical": "undergraduate eligibility"},
+        {"text": "bachelor degree", "canonical": "undergraduate eligibility"}
+      ]
+    },
+    "postgraduate_eligibility": {
+      "phrases": [
+        {"text": "postgraduate course", "canonical": "postgraduate eligibility"},
+        {"text": "masters course", "canonical": "postgraduate eligibility"}
+      ]
+    },
+    "diploma_eligibility": {
+      "phrases": [{"text": "diploma eligibility", "canonical": "diploma eligibility"}]
+    },
+    "age_eligibility": {
+      "phrases": [
+        {"text": "age limit", "canonical": "age eligibility"},
+        {"text": "maximum age", "canonical": "age eligibility"},
+        {"text": "applicant age", "canonical": "age eligibility"}
+      ]
+    },
+    "courses_available": {
+      "phrases": [
+        {"text": "courses available", "canonical": "courses available"},
+        {"text": "programs offered", "canonical": "courses available"},
+        {"text": "which courses", "canonical": "courses available"}
+      ]
+    },
+    "computer_science_course": {
+      "phrases": [
+        {"text": "computer science", "canonical": "computer science course"},
+        {"text": "computer programming", "canonical": "computer science course"}
+      ]
+    },
+    "business_course": {
+      "phrases": [
+        {"text": "business administration", "canonical": "business course"},
+        {"text": "management and marketing", "canonical": "business course"}
+      ]
+    },
+    "design_course": {
+      "phrases": [
+        {"text": "graphic design", "canonical": "design course"},
+        {"text": "visual arts", "canonical": "design course"}
+      ]
+    },
+    "course_selection": {
+      "phrases": [
+        {"text": "choose a course", "canonical": "course selection"},
+        {"text": "choose program", "canonical": "course selection"},
+        {"text": "decide on best program", "canonical": "course selection"},
+        {"text": "decide on the best program", "canonical": "course selection"},
+        {"text": "pick a course", "canonical": "course selection"},
+        {"text": "right course", "canonical": "course selection"}
+      ]
+    },
+    "course_fees": {
+      "phrases": [
+        {"text": "course fees", "canonical": "course fees"},
+        {"text": "tuition", "canonical": "course fees"},
+        {"text": "course cost", "canonical": "course fees"},
+        {"text": "studying here cost", "canonical": "course fees"}
+      ]
+    },
+    "fee_payment": {
+      "phrases": [
+        {"text": "pay fees", "canonical": "fee payment"},
+        {"text": "fee payment", "canonical": "fee payment"},
+        {"text": "debit card", "canonical": "fee payment"},
+        {"text": "pay online", "canonical": "fee payment"}
+      ]
+    },
+    "fee_refund": {
+      "phrases": [
+        {"text": "fee refund", "canonical": "fee refund"},
+        {"text": "refund policy", "canonical": "fee refund"},
+        {"text": "cancelled enrollment refundable", "canonical": "fee refund"}
+      ]
+    },
+    "installment_fees": {
+      "phrases": [
+        {"text": "pay in installments", "canonical": "installment fees"},
+        {"text": "installment option", "canonical": "installment fees"},
+        {"text": "part payment", "canonical": "installment fees"}
+      ]
+    },
+    "course_duration": {
+      "phrases": [
+        {"text": "course duration", "canonical": "course duration"},
+        {"text": "how long course", "canonical": "course duration"},
+        {"text": "academic years", "canonical": "course duration"}
+      ]
+    },
+    "part_time_duration": {
+      "phrases": [
+        {"text": "part time duration", "canonical": "part time duration"},
+        {"text": "evening course", "canonical": "part time duration"},
+        {"text": "evening program", "canonical": "part time duration"}
+      ]
+    },
+    "scholarships_available": {
+      "phrases": [
+        {"text": "scholarships available", "canonical": "scholarships available"},
+        {"text": "financial aid", "canonical": "scholarships available"}
+      ]
+    },
+    "scholarship_eligibility": {
+      "phrases": [
+        {"text": "scholarship eligibility", "canonical": "scholarship eligibility"},
+        {"text": "qualifies for scholarship", "canonical": "scholarship eligibility"},
+        {"text": "merit or need based help", "canonical": "scholarship eligibility"}
+      ]
+    },
+    "scholarship_application": {
+      "phrases": [
+        {"text": "apply for scholarship", "canonical": "scholarship application"},
+        {"text": "scholarship form", "canonical": "scholarship application"},
+        {"text": "submit scholarship", "canonical": "scholarship application"}
+      ]
+    },
+    "library_hours": {
+      "phrases": [
+        {"text": "library timings", "canonical": "library hours"},
+        {"text": "library open", "canonical": "library hours"},
+        {"text": "reading room", "canonical": "library hours"},
+        {"text": "library hours", "canonical": "library hours"}
+      ]
+    },
+    "library_membership": {
+      "phrases": [
+        {"text": "library membership", "canonical": "library membership"},
+        {"text": "library card", "canonical": "library membership"},
+        {"text": "borrowing card", "canonical": "library membership"}
+      ]
+    },
+    "library_books": {
+      "phrases": [
+        {"text": "borrow books", "canonical": "library books"},
+        {"text": "borrowing limit", "canonical": "library books"},
+        {"text": "books can borrow", "canonical": "library books"},
+        {"text": "volumes borrow", "canonical": "library books"}
+      ]
+    },
+    "hostel_available": {
+      "phrases": [
+        {"text": "hostel available", "canonical": "hostel available"},
+        {"text": "hostel accommodation", "canonical": "hostel available"},
+        {"text": "residential rooms", "canonical": "hostel available"}
+      ]
+    },
+    "hostel_fees": {
+      "phrases": [
+        {"text": "hostel fee", "canonical": "hostel fees"},
+        {"text": "hostel rent", "canonical": "hostel fees"},
+        {"text": "accommodation cost", "canonical": "hostel fees"},
+        {"text": "semester rent", "canonical": "hostel fees"}
+      ]
+    },
+    "hostel_application": {
+      "phrases": [
+        {"text": "apply for hostel", "canonical": "hostel application"},
+        {"text": "hostel room", "canonical": "hostel application"},
+        {"text": "hostel admission", "canonical": "hostel application"}
+      ]
+    },
+    "hostel_rules": {
+      "phrases": [
+        {"text": "hostel rules", "canonical": "hostel rules"},
+        {"text": "visitor rules", "canonical": "hostel rules"},
+        {"text": "quiet hours", "canonical": "hostel rules"}
+      ]
+    },
+    "placement_record": {
+      "phrases": [
+        {"text": "placement record", "canonical": "placement record"},
+        {"text": "students get placed", "canonical": "placement record"},
+        {"text": "graduates received offers", "canonical": "placement record"},
+        {"text": "placement percentage", "canonical": "placement record"}
+      ]
+    },
+    "placement_companies": {
+      "phrases": [
+        {"text": "companies visit", "canonical": "placement companies"},
+        {"text": "recruiters", "canonical": "placement companies"},
+        {"text": "companies recruit", "canonical": "placement companies"}
+      ]
+    },
+    "placement_training": {
+      "phrases": [
+        {"text": "placement training", "canonical": "placement training"},
+        {"text": "practice interviews", "canonical": "placement training"},
+        {"text": "prepare interviews", "canonical": "placement training"}
+      ]
+    },
+    "exam_schedule": {
+      "phrases": [
+        {"text": "exam schedule", "canonical": "exam schedule"},
+        {"text": "examination calendar", "canonical": "exam schedule"},
+        {"text": "exam timetable", "canonical": "exam schedule"}
+      ]
+    },
+    "exam_revaluation": {
+      "phrases": [
+        {"text": "exam revaluation", "canonical": "exam revaluation"},
+        {"text": "second marking", "canonical": "exam revaluation"},
+        {"text": "recheck", "canonical": "exam revaluation"}
+      ]
+    },
+    "exam_results": {
+      "phrases": [
+        {"text": "exam results", "canonical": "exam results"},
+        {"text": "view grades", "canonical": "exam results"},
+        {"text": "check marks", "canonical": "exam results"}
+      ]
+    },
+    "attendance_requirement": {
+      "phrases": [
+        {"text": "attendance requirement", "canonical": "attendance requirement"},
+        {"text": "attendance needed", "canonical": "attendance requirement"},
+        {"text": "attendance percentage", "canonical": "attendance requirement"}
+      ]
+    },
+    "attendance_shortage": {
+      "phrases": [
+        {"text": "attendance shortage", "canonical": "attendance shortage"},
+        {"text": "attendance low", "canonical": "attendance shortage"},
+        {"text": "write exams with low attendance", "canonical": "attendance shortage"}
+      ]
+    },
+    "college_timings": {
+      "phrases": [
+        {"text": "college timings", "canonical": "college timings"},
+        {"text": "academic day begin", "canonical": "college timings"},
+        {"text": "college starts", "canonical": "college timings"}
+      ]
+    },
+    "weekend_classes": {
+      "phrases": [
+        {"text": "classes weekends", "canonical": "weekend classes"},
+        {"text": "college open saturday", "canonical": "weekend classes"},
+        {"text": "college open sunday", "canonical": "weekend classes"}
+      ]
+    },
+    "transportation_available": {
+      "phrases": [
+        {"text": "transportation available", "canonical": "transportation available"},
+        {"text": "college buses available", "canonical": "transportation available"}
+      ]
+    },
+    "transportation_routes": {
+      "phrases": [
+        {"text": "bus routes", "canonical": "transportation routes"},
+        {"text": "bus stops", "canonical": "transportation routes"}
+      ]
+    },
+    "campus_facilities": {
+      "phrases": [
+        {"text": "campus facilities", "canonical": "campus facilities"},
+        {"text": "available on campus", "canonical": "campus facilities"}
+      ]
+    },
+    "cafeteria": {
+      "phrases": [
+        {"text": "cafeteria", "canonical": "cafeteria"},
+        {"text": "canteen", "canonical": "cafeteria"},
+        {"text": "where eat", "canonical": "cafeteria"}
+      ]
+    },
+    "contact_information": {
+      "phrases": [
+        {"text": "contact information", "canonical": "contact information"},
+        {"text": "college contact", "canonical": "contact information"}
+      ]
+    },
+    "office_hours": {
+      "phrases": [
+        {"text": "office hours", "canonical": "office hours"},
+        {"text": "administration desk", "canonical": "office hours"},
+        {"text": "administrative office", "canonical": "office hours"}
+      ]
+    }
+  }
+}

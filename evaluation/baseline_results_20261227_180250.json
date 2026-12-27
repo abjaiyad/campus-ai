@@ -1,0 +1,170 @@
+{
+  "dataset": {
+    "tuning_questions": 66,
+    "held_out_questions": 66,
+    "total_questions": 132
+  },
+  "initialization": {
+    "baseline_ms": 2.6880000000346627,
+    "v1_4_ms": 30.887300000017603,
+    "v1_4_mode": "pure_python_fallback"
+  },
+  "tuning": {
+    "questions": 66,
+    "baseline_accuracy": 0.4393939393939394,
+    "v1_4_accuracy": 0.6818181818181818,
+    "v1_4_intent_accuracy": 0.625,
+    "paraphrase_accuracy": 0.5434782608695652,
+    "spelling_accuracy": 1.0,
+    "clarification_accuracy": 1.0,
+    "unknown_rejection_accuracy": 1.0,
+    "baseline_incorrect_answer_rate": 0.19642857142857142,
+    "v1_4_incorrect_answer_rate": 0.125,
+    "baseline_average_latency_ms": 1.8271121212177204,
+    "v1_4_average_latency_ms": 5.99195454545011,
+    "categories": {
+      "paraphrase": {
+        "total": 46,
+        "baseline_accuracy": 0.41304347826086957,
+        "v1_4_accuracy": 0.5434782608695652
+      },
+      "spelling": {
+        "total": 10,
+        "baseline_accuracy": 0.2,
+        "v1_4_accuracy": 1.0
+      },
+      "ambiguous": {
+        "total": 4,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unsupported": {
+        "total": 2,
+        "baseline_accuracy": 0.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unrelated": {
+        "total": 2,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "false_positive": {
+        "total": 1,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "zero_vector": {
+        "total": 1,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      }
+    }
+  },
+  "held_out": {
+    "questions": 66,
+    "baseline_accuracy": 0.4090909090909091,
+    "v1_4_accuracy": 0.696969696969697,
+    "v1_4_intent_accuracy": 0.6428571428571429,
+    "paraphrase_accuracy": 0.5652173913043478,
+    "spelling_accuracy": 1.0,
+    "clarification_accuracy": 1.0,
+    "unknown_rejection_accuracy": 1.0,
+    "baseline_incorrect_answer_rate": 0.125,
+    "v1_4_incorrect_answer_rate": 0.05357142857142857,
+    "baseline_average_latency_ms": 1.1199909090903888,
+    "v1_4_average_latency_ms": 4.028098484854347,
+    "categories": {
+      "paraphrase": {
+        "total": 46,
+        "baseline_accuracy": 0.34782608695652173,
+        "v1_4_accuracy": 0.5652173913043478
+      },
+      "spelling": {
+        "total": 10,
+        "baseline_accuracy": 0.4,
+        "v1_4_accuracy": 1.0
+      },
+      "ambiguous": {
+        "total": 4,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unsupported": {
+        "total": 2,
+        "baseline_accuracy": 0.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unrelated": {
+        "total": 2,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "false_positive": {
+        "total": 1,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "empty": {
+        "total": 1,
+        "baseline_accuracy": 0.0,
+        "v1_4_accuracy": 1.0
+      }
+    }
+  },
+  "overall": {
+    "questions": 132,
+    "baseline_accuracy": 0.42424242424242425,
+    "v1_4_accuracy": 0.6893939393939394,
+    "v1_4_intent_accuracy": 0.6339285714285714,
+    "paraphrase_accuracy": 0.5543478260869565,
+    "spelling_accuracy": 1.0,
+    "clarification_accuracy": 1.0,
+    "unknown_rejection_accuracy": 1.0,
+    "baseline_incorrect_answer_rate": 0.16071428571428573,
+    "v1_4_incorrect_answer_rate": 0.08928571428571429,
+    "baseline_average_latency_ms": 1.3639212121202864,
+    "v1_4_average_latency_ms": 4.6278348484862315,
+    "categories": {
+      "paraphrase": {
+        "total": 92,
+        "baseline_accuracy": 0.3804347826086957,
+        "v1_4_accuracy": 0.5543478260869565
+      },
+      "spelling": {
+        "total": 20,
+        "baseline_accuracy": 0.3,
+        "v1_4_accuracy": 1.0
+      },
+      "ambiguous": {
+        "total": 8,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unsupported": {
+        "total": 4,
+        "baseline_accuracy": 0.0,
+        "v1_4_accuracy": 1.0
+      },
+      "unrelated": {
+        "total": 4,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "false_positive": {
+        "total": 2,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "zero_vector": {
+        "total": 1,
+        "baseline_accuracy": 1.0,
+        "v1_4_accuracy": 1.0
+      },
+      "empty": {
+        "total": 1,
+        "baseline_accuracy": 0.0,
+        "v1_4_accuracy": 1.0
+      }
+    }
+  }
+}

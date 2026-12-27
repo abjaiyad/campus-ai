@@ -1,0 +1,47 @@
+# Python virtual environment
+.venv/
+.venv_py313/
+backend/.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+frontend/test-results/
+frontend/playwright-report/
+frontend/coverage/
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+frontend/testing-artifacts/
+
+# Local release archives, credentials and private exports
+*.zip
+*.pem
+*.key
+.npmrc
+*.tsbuildinfo
+private/
+exports/

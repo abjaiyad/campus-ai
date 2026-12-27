@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "synonyms": [
+    {
+      "canonical": "admission",
+      "terms": ["enrol", "enrollment", "enrolment"],
+      "contexts": ["apply", "application", "college", "submit", "student"]
+    },
+    {
+      "canonical": "admission",
+      "terms": ["joining"],
+      "contexts": ["call", "help", "college", "apply", "application", "questions"]
+    },
+    {
+      "canonical": "admission",
+      "terms": ["registration"],
+      "contexts": ["apply", "application", "college", "student"]
+    },
+    {
+      "canonical": "fee",
+      "terms": ["tuition", "charges", "cost", "price"],
+      "contexts": ["course", "college", "hostel", "study", "semester", "rent"]
+    },
+    {
+      "canonical": "scholarship",
+      "terms": ["financial aid", "financial assistance", "fee concession"],
+      "contexts": []
+    },
+    {
+      "canonical": "library",
+      "terms": ["reading room", "book borrowing"],
+      "contexts": []
+    },
+    {
+      "canonical": "hostel",
+      "terms": ["accommodation", "dormitory", "student residence"],
+      "contexts": ["room", "residence", "student", "college", "stay"]
+    },
+    {
+      "canonical": "placement",
+      "terms": ["recruitment", "campus hiring", "job opportunities"],
+      "contexts": []
+    },
+    {
+      "canonical": "examination",
+      "terms": ["exam", "assessment", "test"],
+      "contexts": ["result", "schedule", "mark", "recheck", "second", "grading"]
+    },
+    {
+      "canonical": "transportation",
+      "terms": ["college bus", "shuttle", "transport"],
+      "contexts": []
+    },
+    {
+      "canonical": "eligibility",
+      "terms": ["entry criteria", "admission requirements"],
+      "contexts": []
+    },
+    {
+      "canonical": "duration",
+      "terms": ["course length", "program length"],
+      "contexts": []
+    },
+    {
+      "canonical": "result",
+      "terms": ["grades", "marks"],
+      "contexts": ["exam", "test", "view", "check", "online"]
+    },
+    {
+      "canonical": "hours",
+      "terms": ["timings", "opening hours"],
+      "contexts": ["library", "college", "office"]
+    }
+  ]
+}
